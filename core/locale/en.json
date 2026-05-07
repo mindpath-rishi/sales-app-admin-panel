@@ -1,0 +1,32 @@
+{
+  "navbar": {
+    "dashboard": "Dashboard",
+    "logout": "Log out",
+    "logoAlt": "Logo"
+  },
+  "auth": {
+    "adminDashboard": "Web Dashboard",
+    "login": "Log in",
+    "signIn": "Sign In to Dashboard",
+    "signInHint": "Enter your username and password to sign in!",
+    "backToDashboard": "Back to dashboard",
+    "logout": "Log out",
+    "email": "Email",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Sign in",
+    "loginError": "Login failed"
+  },
+  "common": {
+    "switchToDark": "Switch to dark mode",
+    "switchToLight": "Switch to light mode",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "loading": "Loading..."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist.",
+    "backHome": "Back to home"
+  }
+}
